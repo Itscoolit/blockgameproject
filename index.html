@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#131613">
+  <title>Block World · A wilderness survival game</title>
+  <meta name="description" content="Shape flint, forge copper, and build a home with friends. See in-game screenshots and get the Block World launcher for Windows.">
+  <link rel="icon" href="pickaxe.png">
+  <link rel="preload" href="Jersey10-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" type="module"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 4 11 2.7V11H2zm10.5-1.5L22 1v10h-9.5zM2 12.5h9v8.7L2 20zm10.5 0H22V23l-9.5-1.5z"/></symbol>
+  </svg>
+  <header>
+    <div class="bar">
+      <a class="brand" href="#home"><img src="pickaxe.png" width="38" height="38" alt="">Block World</a>
+      <nav aria-label="Main" id="menu">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#game">The game</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="actions">
+        <a class="outline" href="https://discord.gg/Kq63zYcNac"><span>Join&nbsp;</span>Discord</a>
+        <button class="menu-button plain" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg><path d="M2 5h20M2 12h20M2 19h20"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="home" aria-labelledby="title">
+      <div class="scene"><img src="shots/shore.webp" alt="" fetchpriority="high"></div>
+      <div class="hero">
+        <h1 id="title">Block World</h1>
+        <p>A wilderness survival game about crafting by hand,<br> building a home, and living off the land with friends.</p>
+        <a class="primary" href="https://github.com/Itscoolit/blockgameproject/releases/latest/download/BlockWorldLauncher.exe"><svg><use href="#download"/></svg>Get the launcher</a>
+        <div class="platform"><svg><use href="#windows"/></svg>Windows <span>·</span> <span>In development</span></div>
+      </div>
+      <div class="reel" role="group" aria-label="Game landscapes">
+        <button class="plain prev" aria-label="Previous landscape"><svg><use href="#back"/></svg></button>
+        <div class="thumbs"></div>
+        <button class="plain next" aria-label="Next landscape"><svg><use href="#back"/></svg></button>
+      </div>
+      <button class="plain expand" aria-label="Open current screenshot" title="Open current screenshot"><svg><use href="#expand"/></svg></button>
+    </section>
+    <section class="section about" id="game">
+      <div>
+        <div class="kicker">The game</div>
+        <h2>From flint to steel</h2>
+        <p>Find a piece of flint in the grass. Chip away the edges, lash it to a stick, and take your first axe into the woods. By nightfall you’ll want a fire and four walls.</p>
+        <p>Shape a clay mould, pour molten copper, then hammer a hot ingot into a saw. With planks and a little running water, you can build a mill that does the cutting for you.</p>
+        <p>Settle an island on your own or share one with up to seven friends. While someone tends the crops, another can shore up a mine or head out in a boat to catch dinner.</p>
+      </div>
+      <button class="feature" data-shot="meadow" aria-label="Enlarge the meadow screenshot"><img src="shots/meadow.webp" srcset="shots/meadow-small.webp 420w, shots/meadow.webp 1600w" sizes="(max-width: 860px) 88vw, 600px" width="1600" height="900" alt="A copper pickaxe in a meadow of red and white flowers" loading="lazy"><svg><use href="#expand"/></svg></button>
+    </section>
+    <section class="section gallery" id="screenshots">
+      <div class="kicker">In the world</div>
+      <h2>Screenshots</h2>
+      <div class="grid"></div>
+    </section>
+    <section class="section" id="faq">
+      <div class="kicker">FAQ</div>
+      <h2>Common questions</h2>
+      <details><summary>Where can I get the game?</summary><p><a class="text" href="https://github.com/Itscoolit/blockgameproject/releases/latest/download/BlockWorldLauncher.exe">Download the Windows launcher</a> and run BlockWorldLauncher.exe to get started.</p></details>
+      <details><summary>Where can I find other players?</summary><p><a class="text" href="https://discord.gg/Kq63zYcNac">Join the Block World Discord</a> to find people to play with, follow updates, and share feedback.</p></details>
+      <details><summary>What do I need to play?</summary><p>The launcher is intended for Windows PCs. The game uses OpenGL 3.3. You’ll need a mouse and keyboard for some crafting and inventory controls.</p></details>
+      <details><summary>How do I play with friends?</summary><p>Up to eight players can share a world. One player opens their world to friends from the pause menu. The others choose “Join a friend” and enter the host’s address. Everyone needs the same build. The host keeps the save and needs to stay in the game.</p></details>
+      <details><summary>Can I just build?</summary><p>Yes. Press G to switch to creative mode. You can fly, place blocks freely, and build without hunger or cold. Press G again to return to survival with your original inventory.</p></details>
+    </section>
+  </main>
+  <footer><div class="section">
+    <a class="brand" href="#home"><img src="pickaxe.png" width="30" height="30" alt="">Block World</a>
+    <a class="plain" href="https://discord.gg/Kq63zYcNac">Join Discord</a>
+  </div></footer>
+  <dialog id="viewer" aria-label="Screenshot viewer">
+    <button class="plain close" aria-label="Close"><svg><use href="#cross"/></svg></button>
+    <figure><img alt=""><figcaption aria-live="polite"></figcaption></figure>
+    <button class="plain prev" aria-label="Previous screenshot"><svg><use href="#back"/></svg></button>
+    <button class="plain next" aria-label="Next screenshot"><svg><use href="#back"/></svg></button>
+  </dialog>
+</body>
+</html>
