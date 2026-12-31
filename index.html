@@ -8,8 +8,8 @@
   <meta name="description" content="Shape flint, forge copper, and build a home with friends. See in-game screenshots and get the Block World alpha launcher for Windows.">
   <link rel="icon" href="pickaxe.png">
   <link rel="preload" href="Jersey10-Regular.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="style.css">
-  <script src="main.js" type="module"></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="main.js?v=2" type="module"></script>
 </head>
 <body>
   <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -19,6 +19,7 @@
     <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
     <symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 4 11 2.7V11H2zm10.5-1.5L22 1v10h-9.5zM2 12.5h9v8.7L2 20zm10.5 0H22V23l-9.5-1.5z"/></symbol>
   </svg>
+  <a class="skip" href="#main">Skip to content</a>
   <header>
     <div class="bar">
       <a class="brand" href="#home"><img src="pickaxe.png" width="38" height="38" alt="">Block World</a>
@@ -34,15 +35,15 @@
       </div>
     </div>
   </header>
-  <main>
+  <main id="main" tabindex="-1">
     <section id="home" aria-labelledby="title">
       <div class="scene"><img src="shots/shore.webp" alt="" fetchpriority="high"></div>
       <div class="hero">
         <h1 id="title">Block World</h1>
         <p>A wilderness survival game about crafting by hand,<br> building a home, and living off the land with friends.</p>
-        <a class="primary" aria-describedby="alpha" href="https://github.com/Itscoolit/blockgameproject/releases/latest/download/BlockWorldLauncher.exe"><svg><use href="#download"/></svg>Get the launcher</a>
+        <a class="primary" aria-describedby="alpha notice" href="https://github.com/Itscoolit/blockgameproject/releases/latest/download/BlockWorldLauncher.exe"><svg><use href="#download"/></svg>Get the launcher</a>
         <div class="platform" id="alpha"><svg><use href="#windows"/></svg>Windows <span>·</span> <strong>Alpha build for testing only</strong></div>
-        <small class="notice">By downloading, you agree to the <a href="legal.html#terms">alpha terms</a>. See our <a href="legal.html#privacy">privacy policy</a>.</small>
+        <small class="notice" id="notice">By downloading, you agree to the <a href="legal.html#terms">alpha terms</a>. See our <a href="legal.html#privacy">privacy policy</a>.</small>
       </div>
       <div class="reel" role="group" aria-label="Game landscapes">
         <button class="plain prev" aria-label="Previous landscape"><svg><use href="#back"/></svg></button>

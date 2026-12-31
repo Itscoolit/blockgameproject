@@ -71,9 +71,17 @@ function menu(open) {
   $('#menu').classList.toggle('open', open);
   $('.menu-button').setAttribute('aria-expanded', String(open));
 }
-$('.menu-button').onclick = () => menu(!$('#menu').classList.contains('open'));
+const toggle = $('.menu-button');
+toggle.onclick = event => {
+  const open = !$('#menu').classList.contains('open');
+  menu(open);
+  if (open && event.detail === 0) $('#menu a').focus();
+};
+document.addEventListener('focusin', e => {
+  if (!e.target.closest('#menu, .menu-button')) menu(false);
+});
 document.addEventListener('click', e => { if (!e.target.closest('.menu-button')) menu(false); });
-document.addEventListener('keydown', e => { if (e.key === 'Escape') menu(false); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && $('#menu').classList.contains('open')) { menu(false); toggle.focus(); } });
 function highlight() {
   const links = [...all('nav a')];
   const current = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2
