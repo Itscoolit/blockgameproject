@@ -1,16 +1,15 @@
 const $ = selector => document.querySelector(selector);
 const all = selector => document.querySelectorAll(selector);
 const scenes = [
-  ['shore', 'Evening on the lakeshore'],
-  ['ridge', 'The mountain shore'],
-  ['autumn', 'Autumn in the woods'],
-  ['cottage', 'A timber house after dark'],
-  ['winter', 'Ice forming at the water’s edge'],
-  ['woods', 'Morning light in the clearing'],
-  ['meadow', 'A copper pickaxe in the meadow'],
-  ['forge', 'Shaping a copper hoe on the anvil'],
-  ['mill', 'A water wheel and its mill race'],
-  ['wolves', 'Wolves hunting at night'],
+  ['spring-blossom-by-the-lake', 'Spring blossoms on the lakeshore'],
+  ['summer-sunset-on-the-lake', 'Summer sunset over the lake'],
+  ['autumn-forest', 'Red and gold trees in the autumn forest'],
+  ['winter-night-house', 'A lamplit house on a snowy winter night'],
+  ['god-rays-in-the-forest', 'Sunbeams through the forest canopy'],
+  ['windmill-at-sunset', 'A mill and water wheel at sunset'],
+  ['forge-at-nightfall', 'The village forge at nightfall'],
+  ['longhouse-in-morning-mist', 'A timber longhouse in the morning mist'],
+  ['lightning-over-the-lake', 'Lightning over the lake in a rainstorm'],
 ];
 const viewer = $('#viewer');
 const reel = $('.thumbs');
@@ -41,7 +40,6 @@ function enlarge(index) {
 }
 scenes.forEach(([key, caption], i) => {
   const img = new Image();
-  if (key === 'meadow') return;
   img.src = 'shots/' + key + '-small.webp';
   img.alt = caption;
   if (i < 5) {
