@@ -110,7 +110,7 @@ details p{padding-bottom:1.25rem}
 details .text{margin-bottom:1.25rem}
 .text:hover{text-decoration:underline}
 footer{background:#0c100e}
-footer .section{padding:2rem 0;justify-content:space-between}
+footer .section{flex-wrap:wrap;gap:1rem;padding:2rem 0;justify-content:space-between}
 footer .brand{font-size:1.8rem}
 footer .plain{font-size:.92rem;color:#ced1c7}
 body:has(dialog[open]){overflow:hidden}
@@ -172,6 +172,23 @@ figcaption{margin-top:1.3rem}
   .grid{gap:8px}
   .grid svg{display:none}
   dialog{padding:2rem 1.35rem}
+}
+.platform strong{color:#ffda90}
+.notice{font-size:.875rem;margin-top:.35rem;text-shadow:0 1px 4px #000,0 0 12px #000;text-wrap:balance}
+.notice a,.legal main a{color:#ffda90;text-decoration:underline;text-underline-offset:.2em}
+.notice a:hover,.legal main a:hover{color:white}
+.legal main{max-width:740px;padding-block:3.5rem}
+.legal h1{font:400 clamp(3rem,7vw,5rem)/.94 var(--display);white-space:normal;text-transform:none;letter-spacing:normal;-webkit-text-stroke:0;text-shadow:none;margin-bottom:1rem}
+.legal section{border-top:1px solid var(--edge);margin-top:2.5rem;padding-top:2rem}
+.legal h2{font-size:3rem}
+.legal h3{font-size:1.2rem;color:var(--gold);margin:1.6rem 0 .35rem}
+.legal code{overflow-wrap:anywhere;font-size:.94em}
+.legal section>a{display:inline-block;margin-top:1.5rem}
+@media(max-width:590px){
+  footer .section{justify-content:center;gap:.8rem 1rem}
+  footer .brand{width:100%}
+  .legal .outline{font-size:.875rem;padding:.4rem .6rem}
+  .platform{font-size:.8rem;gap:.35rem;flex-wrap:wrap}
 }
 @media(prefers-reduced-motion:reduce){
   :root{scroll-behavior:auto}

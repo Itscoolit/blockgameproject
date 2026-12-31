@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#131613">
   <title>Block World · A wilderness survival game</title>
-  <meta name="description" content="Shape flint, forge copper, and build a home with friends. See in-game screenshots and get the Block World launcher for Windows.">
+  <meta name="description" content="Shape flint, forge copper, and build a home with friends. See in-game screenshots and get the Block World alpha launcher for Windows.">
   <link rel="icon" href="pickaxe.png">
   <link rel="preload" href="Jersey10-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="style.css">
@@ -40,8 +40,9 @@
       <div class="hero">
         <h1 id="title">Block World</h1>
         <p>A wilderness survival game about crafting by hand,<br> building a home, and living off the land with friends.</p>
-        <a class="primary" href="https://github.com/Itscoolit/blockgameproject/releases/latest/download/BlockWorldLauncher.exe"><svg><use href="#download"/></svg>Get the launcher</a>
-        <div class="platform"><svg><use href="#windows"/></svg>Windows <span>·</span> <span>In development</span></div>
+        <a class="primary" aria-describedby="alpha" href="https://github.com/Itscoolit/blockgameproject/releases/latest/download/BlockWorldLauncher.exe"><svg><use href="#download"/></svg>Get the launcher</a>
+        <div class="platform" id="alpha"><svg><use href="#windows"/></svg>Windows <span>·</span> <strong>Alpha build for testing only</strong></div>
+        <small class="notice">By downloading, you agree to the <a href="legal.html#terms">alpha terms</a>. See our <a href="legal.html#privacy">privacy policy</a>.</small>
       </div>
       <div class="reel" role="group" aria-label="Game landscapes">
         <button class="plain prev" aria-label="Previous landscape"><svg><use href="#back"/></svg></button>
@@ -68,7 +69,7 @@
     <section class="section" id="faq">
       <div class="kicker">FAQ</div>
       <h2>Common questions</h2>
-      <details><summary>Where can I get the game?</summary><p><a class="text" href="https://github.com/Itscoolit/blockgameproject/releases/latest/download/BlockWorldLauncher.exe">Download the Windows launcher</a> and run BlockWorldLauncher.exe to get started.</p></details>
+      <details><summary>Where can I get the game?</summary><p>This alpha is for testing only. Back up your worlds before updating. By downloading, you agree to the <a href="legal.html#terms">alpha terms</a>. See our <a href="legal.html#privacy">privacy policy</a>.</p><p><a class="text" href="https://github.com/Itscoolit/blockgameproject/releases/latest/download/BlockWorldLauncher.exe">Download the Windows launcher</a> and run BlockWorldLauncher.exe to get started.</p></details>
       <details><summary>Where can I find other players?</summary><p><a class="text" href="https://discord.gg/Kq63zYcNac">Join the Block World Discord</a> to find people to play with, follow updates, and share feedback.</p></details>
       <details><summary>What do I need to play?</summary><p>The launcher is intended for Windows PCs. The game uses OpenGL 3.3. You’ll need a mouse and keyboard for some crafting and inventory controls.</p></details>
       <details><summary>How do I play with friends?</summary><p>Up to eight players can share a world. One player opens their world to friends from the pause menu. The others choose “Join a friend” and enter the host’s address. Everyone needs the same build. The host keeps the save and needs to stay in the game.</p></details>
@@ -77,6 +78,8 @@
   </main>
   <footer><div class="section">
     <a class="brand" href="#home"><img src="pickaxe.png" width="30" height="30" alt="">Block World</a>
+    <a class="plain" href="legal.html#terms">Alpha terms</a>
+    <a class="plain" href="legal.html#privacy">Privacy policy</a>
     <a class="plain" href="https://discord.gg/Kq63zYcNac">Join Discord</a>
   </div></footer>
   <dialog id="viewer" aria-label="Screenshot viewer">
