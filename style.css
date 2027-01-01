@@ -68,7 +68,8 @@ nav [aria-current]::after{content:"";height:3px;position:absolute;bottom:0;left:
 }
 .primary:hover{filter:brightness(1.1)}
 .primary:active{transform:translateY(2px)}
-.hero .primary{width:fit-content;margin-inline:auto;margin-top:2rem;font-size:1.19rem}
+.audience{margin-top:1.25rem;padding:.22em .8em;border-radius:4px;background:#101411ed;color:#ffda90;font-size:1rem;letter-spacing:.035em}
+.hero .primary{width:fit-content;margin-inline:auto;margin-top:.7rem;font-size:1.19rem}
 .primary svg{stroke-width:2.3}
 .platform{margin-top:1.23rem;line-height:1.4;gap:.48rem;font-size:.9rem;font-weight:500;color:#f3f1e6;text-shadow:0 1px 4px #000}
 .platform svg{width:1em;height:1em}
@@ -180,7 +181,7 @@ figcaption{margin-top:1.3rem}
   dialog{padding:2rem 1.35rem}
 }
 .platform strong{color:#ffda90}
-.notice{font-size:.875rem;margin-top:.35rem;text-shadow:0 1px 4px #000,0 0 12px #000;text-wrap:balance}
+.notice{max-width:52ch;font-size:.875rem;margin-top:.35rem;text-shadow:0 1px 4px #000,0 0 12px #000;text-wrap:balance}
 .notice a,.legal main a{color:#ffda90;text-decoration:underline;text-underline-offset:.2em}
 .notice a:hover,.legal main a:hover{color:white}
 .legal main{max-width:44rem;padding-block:clamp(1.75rem,5vw,3.5rem);line-height:1.7}
