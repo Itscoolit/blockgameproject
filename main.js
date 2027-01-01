@@ -1,5 +1,18 @@
 const $ = selector => document.querySelector(selector);
 const all = selector => document.querySelectorAll(selector);
+// Native required validation also guards the download without JavaScript.
+const age = $('#age');
+const launcher = $('.download button');
+function updateLauncher() {
+  launcher.disabled = !age.checked;
+}
+age.addEventListener('change', updateLauncher);
+window.addEventListener('pageshow', () => {
+  age.checked = false;
+  updateLauncher();
+});
+updateLauncher();
+
 const scenes = [
   ['spring-blossom-by-the-lake', 'Spring blossoms on the lakeshore'],
   ['summer-sunset-on-the-lake', 'Summer sunset over the lake'],
